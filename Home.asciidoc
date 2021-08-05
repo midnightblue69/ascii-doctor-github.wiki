@@ -79,3 +79,7 @@ list continuation:: a plus sign (`{plus}`) on a line by itself
 |kbd:[Ctrl+T]
 |Open a new tab
 |===
+
+To save the file, select menu:File[Save].
+
+Select menu:View[Zoom > Reset] to reset the zoom level to the default setting.
