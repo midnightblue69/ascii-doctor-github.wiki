@@ -2,7 +2,7 @@
 :experimental:
 :icons: font
 :source-highlighter: rouge
-
+:rouge-style: gruvbox
 
 Welcome to the ascii-doctor-github wiki!
 
