@@ -1,4 +1,4 @@
-:toc: right
+:toc: righthttps://github.com/midnightblue69/ascii-doctor-github/wiki/Home/_history
 :experimental:
 
 Welcome to the ascii-doctor-github wiki!
@@ -88,3 +88,4 @@ Press the btn:[OK] button when you are finished.
 
 Select a file in the file navigator and click btn:[Open].
 
+Output literal monospace text such as `+{backtick}+` or `+http://localhost:8080+` by enclosing the text in a pair of pluses surrounded by a pair backticks.
