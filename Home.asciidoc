@@ -68,6 +68,7 @@ list continuation:: a plus sign (`{plus}`) on a line by itself
 |Column 2, Row 1
 |===
 
+
 |===
 |Shortcut |Purpose
 
