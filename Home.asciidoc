@@ -1,0 +1,24 @@
+:toc: right
+
+Welcome to the ascii-doctor-github wiki!
+
+= level 1-0
+
+== level 2-0
+
+=== level 3-0
+
+= level 1-1
+
+== level 2-1
+
+=== level 3-1
+
+[source, java]
+----
+public class MyClass {
+    public void hello() {
+
+    }
+}
+----
