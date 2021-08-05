@@ -1,8 +1,13 @@
 :toc: righthttps://github.com/midnightblue69/ascii-doctor-github/wiki/Home/_history
 :experimental:
-:icons:
-:source-highlighter: rouge
-:rouge-style: gruvbox
+
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 
 Welcome to the ascii-doctor-github wiki!
 
