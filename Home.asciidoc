@@ -83,3 +83,8 @@ list continuation:: a plus sign (`{plus}`) on a line by itself
 To save the file, select menu:File[Save].
 
 Select menu:View[Zoom > Reset] to reset the zoom level to the default setting.
+
+Press the btn:[OK] button when you are finished.
+
+Select a file in the file navigator and click btn:[Open].
+
