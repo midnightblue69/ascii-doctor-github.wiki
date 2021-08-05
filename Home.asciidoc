@@ -15,7 +15,7 @@ Welcome to the ascii-doctor-github wiki!
 
 === level 3-1
 
-[source, java,linenums]
+[source, java,linenums,highlight=2..5]
 ----
 public class MyClass {
     public void hello() {
