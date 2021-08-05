@@ -1,5 +1,6 @@
 :toc: righthttps://github.com/midnightblue69/ascii-doctor-github/wiki/Home/_history
 :experimental:
+:source-highlighter: rouge
 
 Welcome to the ascii-doctor-github wiki!
 
