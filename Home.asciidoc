@@ -67,3 +67,13 @@ list continuation:: a plus sign (`{plus}`) on a line by itself
 |Column 1, Row 1
 |Column 2, Row 1
 |===
+
+|===
+|Shortcut |Purpose
+
+|kbd:[F11]
+|Toggle fullscreen
+
+|kbd:[Ctrl+T]
+|Open a new tab
+|===
