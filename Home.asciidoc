@@ -1,6 +1,6 @@
 :toc: righthttps://github.com/midnightblue69/ascii-doctor-github/wiki/Home/_history
 :experimental:
-:icons: font
+:icons:
 :source-highlighter: rouge
 :rouge-style: gruvbox
 
